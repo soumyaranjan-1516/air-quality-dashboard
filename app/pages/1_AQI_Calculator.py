@@ -39,6 +39,7 @@ else:
     subs["role"] = (subs["pollutant"] == dominant).map({True: "driver", False: "other"})
     fig = px.bar(subs, x="pollutant", y="sub_index", color="role",
                  color_discrete_map={"driver": "#d62728", "other": "#9aa5b1"},
+                 category_orders={"pollutant": list(conc)},
                  labels={"sub_index": "Sub-index", "pollutant": ""})
     fig.update_layout(showlegend=False)
     st.plotly_chart(fig, width="stretch")
