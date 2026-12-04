@@ -1,9 +1,10 @@
 from pathlib import Path
 
-RAW_DIR = Path("data/raw")
-INTERIM_DIR = Path("data/interim")
-PROCESSED_DIR = Path("data/processed")
-DOCS_DIR = Path("docs")
+ROOT = Path(__file__).resolve().parents[1]
+RAW_DIR = ROOT / "data" / "raw"
+INTERIM_DIR = ROOT / "data" / "interim"
+PROCESSED_DIR = ROOT / "data" / "processed"
+DOCS_DIR = ROOT / "docs"
 
 # start = first date from which PM2.5 is reasonably complete (from the audit)
 CITIES = {
